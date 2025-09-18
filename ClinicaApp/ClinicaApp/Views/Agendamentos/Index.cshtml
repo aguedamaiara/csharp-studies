@@ -1,0 +1,39 @@
+﻿@model IEnumerable<ClinicaApp.Models.Agendamento>
+
+@{
+    ViewData["Title"] = "Lista de Agendamentos";
+}
+
+<h1>Agendamentos</h1>
+
+<a asp-action="Create" class="btn btn-primary">Criar novo agendamento</a>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.Cliente)</th>
+            <th>@Html.DisplayNameFor(model => model.Especialidade)</th>
+            <th>@Html.DisplayNameFor(model => model.Medico)</th>
+            <th>@Html.DisplayNameFor(model => model.DataConsulta)</th>
+            <th>@Html.DisplayNameFor(model => model.TipoAtendimento)</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var agendamento in Model)
+        {
+            <tr>
+                <td>@agendamento.Cliente</td>
+                <td>@agendamento.Especialidade</td>
+                <td>@agendamento.Medico</td>
+                <td>@agendamento.DataConsulta.ToString("dd/MM/yyyy")</td>
+                <td>@agendamento.TipoAtendimento</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@agendamento.AgendamentoId" class="btn btn-sm btn-warning">Editar</a>
+                    <a asp-action="Delete" asp-route-id="@agendamento.AgendamentoId" class="btn btn-sm btn-danger">Excluir</a>
+                    <a asp-action="Details" asp-route-id="@agendamento.AgendamentoId" class="btn btn-sm btn-info">Detalhes</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

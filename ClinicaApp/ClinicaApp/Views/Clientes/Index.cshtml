@@ -1,0 +1,38 @@
+﻿@model IEnumerable<Cliente>
+
+<a asp-action="Create">Criar novo registro</a>
+    <table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.ClienteId)</th>
+            <th>@Html.DisplayNameFor(model => model.Nome)</th>
+            <th>@Html.DisplayNameFor(model => model.DtNasc)</th>
+            <th>@Html.DisplayNameFor(model => model.Salario)</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+
+
+
+    <tbody>
+        @foreach (var cliente in Model)
+        {
+            <tr>
+                <td>@cliente.ClienteId</td>
+                <td>@cliente.Nome</td>
+                <td>@cliente.DtNasc</td>
+                <td>@cliente.Salario</td>
+                <td>
+                    @* Links para edição de cada iten listado pelo id *@
+                    <a asp-controller="Clientes" asp-action="edit" asp-route-id="@cliente.ClienteId">Editar</a>
+
+                    @* Links para delete de cada iten listado pelo id *@
+                    <a asp-controller="Clientes" asp-action="Delete" asp-route-id="@cliente.ClienteId">Deletar</a>
+
+                    @*<button>Editar</button>*@                    
+                    @* <button>Deletar</button> *@
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

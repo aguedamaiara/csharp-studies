@@ -1,0 +1,55 @@
+# .gitignore para projetos C#
+# Compilados do Visual Studio
+bin/
+obj/
+
+# Arquivos de configuração de usuário
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Pastas e arquivos do Visual Studio
+.vs/
+
+# Arquivos de log
+*.log
+
+# Arquivos de build
+*.dbmdl
+*.dbmdl*
+*.pdb
+*.cache
+*.mdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Arquivos de publicação
+publish/
+
+# Configurações sensíveis
+appsettings.json
+appsettings.*.json
+
+# Outros arquivos comuns
+*.ncrunch*
+_ReSharper*/
+*.[Rr]e[Ss]harper*
+*.DotSettings.user
+
+# Arquivos de backup
+*~
+*.bak
+*.tmp
+
+# Arquivos de pacotes NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Arquivos de Teste
+TestResults/

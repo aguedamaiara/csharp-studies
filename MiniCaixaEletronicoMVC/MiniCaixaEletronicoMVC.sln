@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniCaixaEletronicoMVC", "MiniCaixaEletronicoMVC\MiniCaixaEletronicoMVC.csproj", "{7DD44742-4AA8-4C70-9459-8AF68ADC42AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7DD44742-4AA8-4C70-9459-8AF68ADC42AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DD44742-4AA8-4C70-9459-8AF68ADC42AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DD44742-4AA8-4C70-9459-8AF68ADC42AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DD44742-4AA8-4C70-9459-8AF68ADC42AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {78C57C43-0CBD-4848-A06F-992CF5889F36}
+	EndGlobalSection
+EndGlobal
